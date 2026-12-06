@@ -1,9 +1,9 @@
 ---
-title: Healthcare Data Platform Design System
+title: B2B Healthcare Data Management Platform
 number: 3
 position: Sole UI/UX Designer
 role: UI/UX Designer
-client: B2B SaaS Healthcare Data Platform (confidential)
+client: Healthcare Tech company (confidential)
 users: Healthcare organization administrators, data operations staff, integration specialists
 team: Product leadership, engineering team, sole UI/UX designer
 short_desc: Built a design system from scratch that sped up prototyping and made workflows feel consistent across the product.
