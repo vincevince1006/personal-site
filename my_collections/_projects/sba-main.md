@@ -1,15 +1,15 @@
 ---
 title: SBA-SBIR Website
-number: 3
+number: 4
 position: Designer, Researcher, Development
 role: Lead UI/UX Designer
 client: U.S. Small Business Administration
 users: Small Businesses, Federal Data Analysts
 team: One (1) Project Manager, one (1) Business Analyst, three (3) Developers
-short_desc: The official website for the Small Business Administration's seed funding and investment program.
+short_desc: Rebuilt information architecture around applicants and program information, and moved the site from Drupal 7 to Drupal 10.
 hero-img: sba-main-hero.png
 year: 2021-22, 2024-2025
-postition: 'b'
+position: 'd'
 link: https://www.sbir.gov
 tags: [UI Design, Website, Drupal, Search Applications]
 layout: case-study

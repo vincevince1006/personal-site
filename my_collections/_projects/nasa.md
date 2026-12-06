@@ -1,15 +1,15 @@
 ---
 title: NASA ProSAMS
-number: 2
+number: 1
 position: Designer, Researcher
 role: UI/UX Designer
 client: NASA Ames Research Center
 users: Aerospace Companies, Laboratories, Federal Data Analysts
 team: Project Manager, two (2) Business Analysts, four (4) Developers, Junior UX Designer, Content Strategist, UX Researcher
-short_desc: SBIR-STTR funding application and management software for NASA's small business accelerator program.
+short_desc: Replaced a 30-year-old award management system. New designs resulted in  fewer non-compliant proposals and faster review cycles.
 hero-img: nasa-hero.png
 year: 2022-2024
-postition: 'a'
+position: 'c'
 tags: [UI Design, Research, Web Application, Financial Data]
 layout: case-study
 callout: I was the lead UI designer on the initial phases of this re-launch of the NASA SBIR-STTR applicant funding portal (ProSAMS). The project had my team taking a product that had been with NASA for 35 years, giving it a complete UI overhaul, and designing the data management process for both the agency user and small business applicants.

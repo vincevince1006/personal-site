@@ -1,11 +1,11 @@
 ---
 title: SBA-SBIR (Small Business Innovation Research) Data Reporting Portal
-number: 4
+number: 5
 position: Designer, Researcher, Development
-short_desc: Central data management tool for all recipients of federal SBIR/STTR funding. 
+short_desc: Modernized reporting for a $4B program and 6,000+ awards; help desk requests about finding data dropped significantly. 
 hero-img: sba-app-hero.png
 year: 2022-2025
-postition: 'c'
+position: 'e'
 tags: [UI Design, Web Application, Angular, Sensitive Data]
 layout: case-study
 callout: I helped make the SBIR-STTR grant management software easier for businesses and federal agencies to track their dollar amounts, solicit funding opportunities, and visualize the success of their grants and awards.

@@ -1,12 +1,12 @@
 ---
 title: Govinfo.gov
-number: 1
+number: 2
 position: Designer, Researcher, Development
-short_desc: An official digital document repository for the U.S. Government, focusing on congressional documents and federal regulations.
+short_desc: Cleared the design backlog and brought Section 508 compliance into all new work.
 hero-img: govinfo-hero.png
 year: 2019-2021
 link: https://www.govinfo.gov
-postition: 'a'
+position: 'b'
 tags: [UI Design, Web Application, Drupal]
 layout: case-study
 context: Took a Congressional records research and data storage product from an initial launch into it's next iterations based on the client's vision.
