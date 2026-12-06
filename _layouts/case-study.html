@@ -26,9 +26,11 @@ layout: default
 
 <section class="flex flex-col lg:flex-row">
     <div class="w-full lg:w-3/5 my-4 pr-8">
-        <h4 class="mb-4">Background</h4>
-        <p>{{ page.summary | markdownify }}</p>
-        <h4 class="my-4">Successes</h4>
+        <h3 class="font-heading mb-4">Background</h3>
+        <div class="case-study__section">
+            <p>{{ page.summary | markdownify }}</p>
+        </div>
+        <h3 class="font-heading my-4">Successes</h3>
         <p>{{ page.noted-successes | markdownify }}</p>
     </div>
 
@@ -58,7 +60,7 @@ layout: default
     <div class="mt-10">
         <h3 class="font-heading my-4">Design Process</h3>
         {% for x in page.process %}
-        <div class="flex flex-col pb-6 gap-4 case-study__section-body">
+        <div class="flex flex-col pb-6 gap-4 case-study__section">
         <h4 class="my-2">{{ x.phase }}</h4>
         <div class="flex md:flex-row flex-col gap-x-6">
             <div class="md:w-2/5 w-full pr-4">{{ x.description | markdownify }}</div>
@@ -73,11 +75,11 @@ layout: default
         </div>
         {% if x.image1 %}
         <div class="flex md:flex-row flex-col gap-x-6 justify-center">
-            <div class="{% if x.image2 %}md:w-2/4{% else %}md:w-3/4{% endif %} my-4 px-4">
-                <a href="{{ x.image1 }}"><img class="case-study__img md:max-w-md" src="{{ x.image1 }}" alt="{{ x.image1alt | escape }}"/></a>
+            <div class="{% if x.image2 %}md:w-2/4{% else %}md:w-full{% endif %} my-4">
+                <a href="{{ x.image1 }}"><img class="case-study__img {% if x.image2 %}md:max-w-md{% else %}max-w-full{% endif %}" src="{{ x.image1 }}" alt="{{ x.image1alt | escape }}"/></a>
             </div>
             {% if x.image2 %}
-            <div class="md:w-2/4 my-4 px-4">
+            <div class="md:w-2/4 my-4">
                 <a href="{{ x.image2 }}"><img class="case-study__img md:max-w-md" src="{{ x.image2 }}" alt="{{ x.image2alt | escape }}"/></a>
             </div>
             {% endif %}
@@ -89,8 +91,9 @@ layout: default
 </section>
 {% endif %}
 {% if page.lessons %}
-    <div class="mt-10">
+    <div class="mt-10 w-full lg:w-3/5 my-4 pr-8 case-study__section">
         <h3 class="font-heading my-4">What I learned, and would do differently</h3>
+        <p>{{ page.lessons | markdownify }}</p>
     </div>
 {% endif %}
 

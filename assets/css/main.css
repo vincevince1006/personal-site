@@ -200,11 +200,11 @@ header a {
     }
 }
 
-.case-study__section-body p {
+.case-study__section p {
     margin-bottom: 1rem;
 }
 
-.case-study__section-body a {
+.case-study__section a {
     text-decoration: underline;
     color: var(--color-links);
 }
