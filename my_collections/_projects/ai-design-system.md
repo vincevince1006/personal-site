@@ -3,13 +3,13 @@ title: B2B Healthcare Data Management Platform
 number: 3
 position: Sole UI/UX Designer
 role: UI/UX Designer
-client: Healthcare Tech company (confidential)
+client: Healthcare tech company (confidential)
 users: Healthcare organization administrators, data operations staff, integration specialists
 team: Product leadership, engineering team, sole UI/UX designer
 short_desc: Built a design system from scratch that sped up prototyping and made workflows feel consistent across the product.
 hero-img: design-system-hero.png
 year: 2025-2026
-position: 'a'
+home-position: 'a'
 tags: [Design System, AI Prototyping, Healthcare, Web Application]
 layout: case-study
 callout: As the sole UI/UX designer on a B2B SaaS healthcare data platform, I built the product's first design system from the ground up, including design tokens, a Storybook component library, and a documentation site, and used AI tools to turn Figma designs into working code prototypes.
@@ -18,7 +18,7 @@ context: Built a consistent design system for a product that had no formal compo
 summary: |
   The platform helps healthcare organizations manage complex data workflows, including user management, document processing, audit logging, and integration channels. When I joined, screens had been built one at a time with little to no shared patterns, and the user experience was described as **feeling disjointed** by the product team.
 
-  After running heuristic reviews of existing and in-progress designs, I went to my manager and made the case for a design system to **fix those inconsistencies** and improve developer hand-off. I got buy-in, then coordinated hosting for Storybook and the documentation site, and planned the rollout with engineering.
+  After running heuristic reviews of existing and in-progress designs, I went to my manager and made the case for a design system to **fix those inconsistencies** and improve developer hand-off. I got buy-in, then coordinated hosting for Storybook and the documentation site, set up Style Dictionary to generate tokens, and planned the rollout with engineering.
 noted-successes: |
   The design system was adopted by the full engineering team, and prototyping new screens became **significantly faster**, since new work started from shared tokens and components instead of a blank page. Workflows that once felt disconnected now **share consistent patterns** for navigation, forms, permissions, and errors. The design system also gave us room to explore new feature opportunities with product teams, testing ideas as working prototypes before committing engineering time.
 
@@ -30,6 +30,7 @@ process:
         - Modals were opening on top of modals, features like uploading and using document processing tools were different from screen to screen, and these inconsistencies added up over time.
         - Admin-level privileges could be accidentally disabled and needed help desk interventions to re-enable.
         - Filter functionality was different from table to table; overall functions and controls needed to be in more consistent places.
+        - There was no dark mode or defined color palette that engineering could easily pull from for new components.
       image1: "/assets/images/case-study/ai-design-system/process.png"
       image1alt: "Illustrative audit board grouping inconsistent buttons, form fields, and error messages found across product screens"
     - phase: Foundations
@@ -45,12 +46,15 @@ process:
       image1alt: "Sample design tokens: spacing scale (8–32px), type presets for caption, body, and heading, and semantic color tokens for text, surface, and action."
     - phase: Components and Documentation
       description: |
-        I created the component library first in Figma, naming all layers and using tokens, and then used Claude Code to build each one as React components in Storybook. Each component was stress-tested and reviewed for accuracy. I also published a documentation site that explained when and how to use each component. 
+        I created the component library first in Figma, naming all layers and using Figma variables, and then used Claude Code via Figma's MCP server to build each one as a React component in Storybook. 
+        
+        After some research, I brought in Style Dictionary and the DTCG (Design Tokens Community Group) JSON format to better codify our token choices and have it standardized across the project. Each component was stress-tested and reviewed for accuracy after being put through AI tooling. I also published a documentation site that explained when and how to use each component. 
         
         Beyond individual components, I documented other design system rules and choices that would guide AI tools during prototyping: voice and tone for content, accessibility considerations, token naming conventions, and spacing guidelines.
       findings:
         - Documenting rules and reasoning, not just components, gave engineers answers to "how should this behave?" instead of just "what does this button look like?"
-        - Working closely with engineering during the build led to adoption by the full team.
+        - Using the DTCG standard streamlined the process for creating reusable CSS variables and, in turn, made them more easily recognized by AI.
+        - Working closely with engineering to ensure all new tokens and components met coding standards and practices led to better adoption by the full team.
         - Design-to-development handoffs got faster because designs and code now shared the same building blocks.
       image1: "/assets/images/case-study/ai-design-system/component-example.png"
       image1alt: "Illustrative component anatomy diagram for a form field, labeling the label, input, helper text, and error state"
@@ -58,14 +62,16 @@ process:
       image2alt: "Illustrative documentation page for a sample component, with usage guidelines"
     - phase: Prototyping with AI
       description: |
-        Once the design system was in a viable place, I used Claude Code to move designs from Figma into full, working code prototypes built on the real components. I also pushed to consolidate everything into a monorepo, then organized and linked the files so they ran smoothly. The working prototypes let product and engineering click through complete flows with realistic states and mock data before any production-level work began.
+        Once the design system was in a viable place, I used Claude Code and Figma's MCP server to move designs that were built in Figma into full, working code prototypes that also used the real components. 
+        
+        I tapped engineering leadership to consolidate everything into a monorepo, then organized and linked the files so they ran smoothly. The working prototypes let product and engineering click through complete flows with realistic states and mock data before any production-level work began. The documentation site was also built through a CI process that ran whenever the files were changed.
       findings:
         - Prototypes built using the design system looked and behaved like the real product, so feedback was more accurate. I did screen recordings for approval from product managers who didn't have access to our Bitbucket instance. 
         - I reviewed every AI-generated output for accuracy, consistency with the system, and accessibility before sharing it.
         - Faster prototyping let the team test more ideas, including new feature directions, without tying up engineering time.
 
 lessons: | 
-  This was my first start-to-finish project using AI to help write code, generate structured documentation, and build a design token system. I learned the importance of giving AI structured context through markdown files, which kept its output consistent and easier to manage.
+  This was my first start-to-finish project using AI to help write code, generate structured documentation, and build a design token system. I learned the importance of giving AI structured context through markdown and JSON files, which kept its output consistent and easier to manage.
 
-  With more time, I'd run usability tests on current workflows and on a prototype, measuring and comparing time on task. I'd also compare heuristic evaluations of screens with and without the design system to show product the improvements, or find where more refinement is needed.
+  With more time, I'd run usability tests on current workflows and on a prototype, measuring and comparing time on task. I'd also compare heuristic evaluations of screens with and without the new design system in place to show product the improvements, or find where more refinement may have been needed.
 ---
