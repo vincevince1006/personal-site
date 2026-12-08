@@ -6,7 +6,7 @@ short_desc: Cleared the design backlog and brought Section 508 compliance into a
 hero-img: govinfo-hero.png
 year: 2019-2021
 link: https://www.govinfo.gov
-position: 'b'
+home-position: 'b'
 tags: [UI Design, Web Application, Drupal]
 layout: case-study
 context: Took a Congressional records research and data storage product from an initial launch into it's next iterations based on the client's vision.

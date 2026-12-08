@@ -31,7 +31,7 @@ title: Homepage
 <section class="max-w-5xl flex flex-col py-6 mx-4 md:mx-auto">
     <div class="container mx-auto my-4">
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 homepage-card">
-    {% assign sorted_projects = site.projects | sort: 'position' %}
+    {% assign sorted_projects = site.projects | sort: 'home-position' %}
     {% for project in sorted_projects %}
             <a class="bg-white rounded-lg shadow-md border border-gray-200 hover:shadow-lg transition-shadow" href="{{project.url}}">
             <img class="rounded-tr-lg rounded-tl-lg" src="/assets/images/{{ project.hero-img }}" alt=""/>
