@@ -18,7 +18,7 @@ context: Built a consistent design system for a product that had no formal compo
 summary: |
   The platform helps healthcare organizations manage complex data workflows, including user management, document processing, audit logging, and integration channels. When I joined, screens had been built one at a time with little to no shared patterns, and the user experience was described as **feeling disjointed** by the product team.
 
-  After running heuristic reviews of existing and in-progress designs, I went to my manager and made the case for a design system to **fix those inconsistencies** and improve developer hand-off. I got buy-in, then coordinated hosting for Storybook and the documentation site, set up a monorepo for all new component code and AI prototypes, and planned the rollout with engineering.
+  After running heuristic reviews of existing and in-progress designs, I went to my manager and made the case for a design system to **fix those inconsistencies** and improve developer hand-off. I got buy-in, then coordinated hosting for Storybook and the documentation site, and planned the rollout with engineering.
 noted-successes: |
   The design system was adopted by the full engineering team, and prototyping new screens became **significantly faster**, since new work started from shared tokens and components instead of a blank page. Workflows that once felt disconnected now **share consistent patterns** for navigation, forms, permissions, and errors. The design system also gave us room to explore new feature opportunities with product teams, testing ideas as working prototypes before committing engineering time.
 
@@ -58,7 +58,7 @@ process:
       image2alt: "Illustrative documentation page for a sample component, with usage guidelines"
     - phase: Prototyping with AI
       description: |
-        Once the design system was in a viable place, I used Claude Code to move designs from Figma into full, working code prototypes built on the real components. That let product and engineering click through complete flows with realistic states and mock data before any production-level work began.
+        Once the design system was in a viable place, I used Claude Code to move designs from Figma into full, working code prototypes built on the real components. I also pushed to consolidate everything into a monorepo, then organized and linked the files so they ran smoothly. The working prototypes let product and engineering click through complete flows with realistic states and mock data before any production-level work began.
       findings:
         - Prototypes built using the design system looked and behaved like the real product, so feedback was more accurate. I did screen recordings for approval from product managers who didn't have access to our Bitbucket instance. 
         - I reviewed every AI-generated output for accuracy, consistency with the system, and accessibility before sharing it.
