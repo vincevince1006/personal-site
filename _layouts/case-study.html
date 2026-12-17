@@ -23,36 +23,32 @@ layout: default
     {% endif %}
     </div>
 <p class="lg:w-3/5 mb-6 mt-4 site-text-lg text-gray-700">{{ page.context }}</p>
+<p class="lg:w-3/5 text-gray-700"><strong>Role:</strong> {{ page.role }}</p>
+<p class="lg:w-3/5 mt-4 text-gray-700"><strong>Client:</strong> {{ page.client }}</p>
+<section class="mt-4">
+    <p class="lg:w-3/5 text-gray-700"><strong>Users</strong><p>
+    <p class="lg:w-3/5">{{ page.users }}</p>
+</section>
+
+<section class="mt-4 lg:w-3/5">
+    <p class=" text-gray-700"><strong>Strategic Value</strong><p>
+    {{ page.strategic | markdownify }}
+</section>
+
+<section class="mt-4 lg:w-3/5">
+    <p class=" text-gray-700"><strong>Strategic Impact</strong><p>
+    {{ page.impact | markdownify }}
+</section>
 
 <section class="flex flex-col lg:flex-row">
     <div class="w-full lg:w-3/5 my-4 pr-8">
         <h3 class="font-heading mb-4">Background</h3>
         <div class="case-study__section">
-            <p>{{ page.summary | markdownify }}</p>
+            <p>{{ page.background | markdownify }}</p>
         </div>
-        <h3 class="font-heading my-4">Successes</h3>
-        <p>{{ page.noted-successes | markdownify }}</p>
+        <h3 class="font-heading my-4">Outcome</h3>
+        <p>{{ page.outcome | markdownify }}</p>
     </div>
-
-    {% comment %} <div class="modern-card h-full lg:w-2/5 border-dashed border-2 border-gray-200">
-    <div class="card-content p-8">
-        <div>
-            <div class="mb-4">
-                <h5 class="font-bold"><span class="text-gray-400 italic mr-1">Role</span> {{ page.role }}</h5>
-            </div>
-            <div class="mb-2">
-                <p class="mb-1 text-gray-700"><span class="text-gray-400 italic mr-1">Client</span> {{ page.client }}</p>
-            </div>
-            <div class="mb-2">
-                <p class="mb-1 text-gray-700"><span class="text-gray-400 italic mr-1">Primary Users</span> {{ page.users }}</p>
-            </div>
-            <div class="mb-2">
-                <p class="mb-1 text-gray-700"><span class="text-gray-400 italic mr-1">Team</span> {{ page.team }}</p>
-            </div>
-        </div>
-    </div> 
-    </div>
-    {% endcomment %}
 </section>
 
 {% if page.process %}
@@ -75,12 +71,12 @@ layout: default
         </div>
         {% if x.image1 %}
         <div class="flex md:flex-row flex-col gap-x-6 justify-center">
-            <div class="{% if x.image2 %}md:w-2/4{% else %}md:w-full{% endif %} my-4">
-                <a href="{{ x.image1 }}"><img class="case-study__img {% if x.image2 %}md:max-w-md{% else %}max-w-full{% endif %}" src="{{ x.image1 }}" alt="{{ x.image1alt | escape }}"/></a>
+            <div class="{% if x.image2 %}xl:w-2/4{% else %}md:w-full{% endif %} my-4">
+                <a href="{{ x.image1 }}"><img class="case-study__img {% if x.image2 %}xl:max-w-md{% else %}max-w-3xl{% endif %}" src="{{ x.image1 }}" alt="{{ x.image1alt | escape }}"/></a>
             </div>
             {% if x.image2 %}
-            <div class="md:w-2/4 my-4">
-                <a href="{{ x.image2 }}"><img class="case-study__img md:max-w-md" src="{{ x.image2 }}" alt="{{ x.image2alt | escape }}"/></a>
+            <div class="xl:w-2/4 my-4">
+                <a href="{{ x.image2 }}"><img class="case-study__img xl:max-w-md" src="{{ x.image2 }}" alt="{{ x.image2alt | escape }}"/></a>
             </div>
             {% endif %}
         </div>
