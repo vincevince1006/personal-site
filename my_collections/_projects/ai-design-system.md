@@ -24,7 +24,7 @@ background: |
 
   After running heuristic reviews of existing and in-progress designs, I went to my manager and made the case for a design system to **fix those inconsistencies** and improve developer hand-off. I got buy-in, then coordinated hosting for Storybook and the documentation site, set up Style Dictionary to generate tokens, and planned the rollout with engineering.
 outcome: |
-  Prototyping **new screens and workflows went from days to hour**, since new work started from shared tokens and components instead of a blank page. Workflows that once felt disconnected now share consistent patterns for navigation, forms, permissions, and errors. The design system also gave us room to explore new feature opportunities with product teams, testing ideas as working prototypes before committing engineering time.
+  Prototyping **new screens and workflows went from days to hours**, since new work started from shared tokens and components instead of a blank page. Workflows that once felt disconnected now share consistent patterns for navigation, forms, permissions, and errors. The design system also gave us room to explore new feature opportunities with product teams, testing ideas as working prototypes before committing engineering time.
 
 process:
     - phase: Heuristic reviews and gaps in the current system
