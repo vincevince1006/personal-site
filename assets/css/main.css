@@ -80,7 +80,7 @@
     }
     body {
         background-size: 40px 40px;
-        background-image: radial-gradient(circle, #95959544 1px, rgba(0, 0, 0, 0) 1px);
+        background-image: radial-gradient(circle, #d6d6d644 1px, rgba(0, 0, 0, 0) 1px);
     }
 
     h1 { 
