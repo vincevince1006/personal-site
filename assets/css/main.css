@@ -80,7 +80,7 @@
     }
     body {
         background-size: 40px 40px;
-        background-image: radial-gradient(circle, #95959544 1px, rgba(0, 0, 0, 0) 1px);
+        background-image: radial-gradient(circle, #d6d6d644 1px, rgba(0, 0, 0, 0) 1px);
     }
 
     h1 { 
@@ -167,12 +167,13 @@ header a {
     background: var(--color-text);
 }
 
-.slanted-edge--reverse {
-    --p: 70px;
-    height: 180px;
-    width: 100%;
-    aspect-ratio: 1;
-    clip-path: polygon(0 0, 100% var(--p), 100% 100%, 0 100%);
+@media (max-width: 425px) {
+  .slanted-edge {
+    clip-path: none;
+    height: auto;
+    aspect-ratio: auto;
+    padding-bottom: 1.5rem;
+  }
 }
 
 .decorative-divider {
